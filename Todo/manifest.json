@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Todo Reminder",
+  "description": " Task Management.",
+  "version": "1.0",
+  "devtools_page": "devtools.html",
+  "permissions": ["alarms", "notifications", "storage"],
+  "action": {
+    "default_title": "Todo App"
+  }
+}
