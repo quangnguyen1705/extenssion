@@ -11,7 +11,7 @@ function renderTasks() {
       const li = document.createElement('li');
       li.innerHTML = `
         <span>${task}</span>
-        <span class="delete-btn" data-index="${index}">✖</span>
+        <span class="delete-btn" data-index="${index}">Delete</span>
       `;
       taskList.appendChild(li);
     });
